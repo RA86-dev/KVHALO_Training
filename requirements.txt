@@ -1,0 +1,8 @@
+torch>=2.0.0
+transformers>=4.40.0
+wandb
+numpy
+pyyaml
+# Optional: required for convert.py with .parquet inputs
+# pandas
+# pyarrow
